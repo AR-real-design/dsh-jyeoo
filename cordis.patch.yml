@@ -1,0 +1,5 @@
+# Register the environment-facing plugin. The Host plugin registers the
+# Jyeoo MCP server, its Plugins-page account, and its bundled skill itself.
+- insert:
+    - id: jyeoo
+      name: dsh-jyeoo

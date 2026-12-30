@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jyeoo",
+    "description": "Connect your Jyeoo account on the Jyeoo plugin page (Plugins) to search existing exam papers and create papers with AI. Returns paper metadata, item outlines, and jyeoo.com links; question text, answers, and analyses stay on Jyeoo. This is a community connector, not an official DeepSeek plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}

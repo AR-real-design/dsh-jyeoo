@@ -1,0 +1,54 @@
+{
+  "name": "dsh-jyeoo",
+  "version": "0.1.0",
+  "description": "Jyeoo (菁优网) connector for DeepSeek Harness: search existing exam papers and create papers with AI through Jyeoo's hosted MCP server.",
+  "license": "MIT",
+  "author": "AR-real-design",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AR-real-design/dsh-jyeoo.git"
+  },
+  "homepage": "https://github.com/AR-real-design/dsh-jyeoo#readme",
+  "bugs": {
+    "url": "https://github.com/AR-real-design/dsh-jyeoo/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "jyeoo",
+    "菁优网",
+    "education",
+    "mcp"
+  ],
+  "type": "module",
+  "icon": "./icon.svg",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "skills",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/plugin.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  }
+}
