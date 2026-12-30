@@ -18,17 +18,13 @@
 
 **从插件市场：** 在 [dsh-market](https://github.com/dsh-market/dsh-market) 中搜索 `dsh-jyeoo` 安装（社区清单收录后可见）。
 
-**从 GitHub：** 在 DSH 的“插件”页选择 **Add plugin**，填入：
-
-```
-github:AR-real-design/dsh-jyeoo
-```
-
-或在命令行中执行（把 `<profile>` 换成你的 profile，例如 `desktop`）：
+**从 GitHub（命令行）：** 把 `<profile>` 换成你的 profile（例如 `desktop`）：
 
 ```sh
 dsh plugin --profile <profile> add github:AR-real-design/dsh-jyeoo
 ```
+
+也可以先克隆本仓库，再在 DSH 的“插件”页选择 **Add plugin** 并填入本地目录。
 
 本插件是纯 JavaScript，没有构建步骤和运行时依赖；仓库根目录的 `package.json` 已声明 `dsh.bundle`，`cordis.patch.yml` 位于同一目录。
 
